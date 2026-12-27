@@ -1,0 +1,6 @@
+{
+  "name": "Tomato Live",
+  "description": "Real-time food order dispatch, async worker queue, rider GPS ingestion, and live tracking backend with interactive operations console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
